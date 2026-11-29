@@ -166,6 +166,30 @@ fiberdoctor/
 
 ---
 
+## Sample Output (Synthetic)
+
+Example optical triage summary generated against synthetic fixtures:
+
+```text
+OLT olt-synth-a (ZTE C320) — 184 ONUs scanned
+  OK       (-16.0 to -25.0 dBm) : 176
+  WARNING  (-25.1 to -27.9 dBm) :   5  [drop-cable aging / dirty connector]
+  CRITICAL (<= -28.0 dBm)       :   2  [gpon-onu_1/1/2:4, gpon-onu_1/1/2:9 — shared PON port]
+  LOS / No Signal               :   1  [power off / local fiber cut]
+```
+
+---
+
+## Related Projects (FTTH Suite)
+
+| Repository | Description |
+|---|---|
+| **[G-A-S-UNIVERSE/airing-go](https://github.com/G-A-S-UNIVERSE/airing-go)** | Go-native 4-layer ISP automation engine (Zabbix · LibreNMS · Akvorado · OLT) |
+| **[G-A-S-UNIVERSE/airing](https://github.com/G-A-S-UNIVERSE/airing)** | Python FastAPI OLT orchestration reference API |
+| **[gas-gatrapurna/fiber-route-kml](https://github.com/gas-gatrapurna/fiber-route-kml)** | FTTx optical route KML/KMZ generator with 1310/1550 nm link budget |
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). New vendor drivers are welcome -
